@@ -1,5 +1,5 @@
 id,type,question,reference_answer,source_doc_ids,expected_tool
-Q01,doc,What grade points does an A- carry at FAST?,A- carries 3.67 grade points.,rules_ch2_grading,
+Q01,doc,What grade points does an A- carry at FAST?,A- carries 3.67 grade points.,rules_ch2_grading;nu_grading,
 Q02,doc,"Are C-, D+ and D passing grades?","Yes, they are passing grades, but the student may repeat the course to improve it.",rules_ch2_grading,
 Q03,doc,What is the last date to withdraw from a course in a regular semester?,"The last day of the makeup week, i.e. the end of week 17 (16 teaching weeks + 1 makeup week).",rules_ch4_registration,
 Q04,doc,Can I withdraw from a course in my first semester?,"No, unless the Director approves it for unavoidable circumstances.",rules_ch4_registration,
