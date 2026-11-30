@@ -3,3 +3,5 @@ data/chroma/
 __pycache__/
 *.pyc
 .venv/
+venv/
+part_b_results.csv

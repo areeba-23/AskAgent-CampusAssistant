@@ -45,12 +45,19 @@ def format_context(chunks):
 
 def answer(question, k=config.TOP_K):
     chunks = retrieve(question, k)
+    return answer_from_chunks(question, chunks)
 
+
+def answer_from_chunks(question, chunks, extra_context=""):
     # Guard 1: nothing relevant was retrieved -> refuse without calling the LLM.
-    if not chunks or chunks[0]["score"] < config.MIN_SIMILARITY:
+    # A tool result in extra_context is a good enough reason to still answer.
+    if not extra_context and (not chunks or chunks[0]["score"] < config.MIN_SIMILARITY):
         return {"answer": config.REFUSAL, "sources": [], "chunks": chunks}
 
-    reply = chat(SYSTEM_PROMPT, f"Context:\n{format_context(chunks)}\n\nQuestion: {question}")
+    prompt = f"Context:\n{format_context(chunks)}\n\n"
+    if extra_context:
+        prompt += f"Tool result (computed exactly, no citation needed):\n{extra_context}\n\n"
+    reply = chat(SYSTEM_PROMPT, prompt + f"Question: {question}")
     reply = re.sub(r"【(\d+)(?:†[^】]*)?】", r"[\1]", reply)   # model sometimes uses fullwidth brackets
 
     # Guard 2: the LLM itself said the context does not answer the question.
