@@ -1,0 +1,31 @@
+id,type,question,reference_answer,source_doc_ids,expected_tool
+Q01,doc,What grade points does an A- carry at FAST?,A- carries 3.67 grade points.,rules_ch2_grading,
+Q02,doc,"Are C-, D+ and D passing grades?","Yes, they are passing grades, but the student may repeat the course to improve it.",rules_ch2_grading,
+Q03,doc,What is the last date to withdraw from a course in a regular semester?,"The last day of the makeup week, i.e. the end of week 17 (16 teaching weeks + 1 makeup week).",rules_ch4_registration,
+Q04,doc,Can I withdraw from a course in my first semester?,"No, unless the Director approves it for unavoidable circumstances.",rules_ch4_registration,
+Q05,doc,Do I get a fee refund if I withdraw from a course?,"No. Fees are not refunded for withdrawn courses.",rules_ch4_registration,
+Q06,doc,I am on a scholarship. Can I withdraw from a course?,"No. Students receiving any form of financial support cannot withdraw from a course.",rules_ch4_registration,
+Q07,doc,Within how many weeks can I add or drop a course?,"Within the first two weeks of a regular semester, with HoD approval (not allowed in the first semester or in summer).",rules_ch4_registration,
+Q08,doc,What attendance is required and how much absence can be condoned?,"100% attendance is required; the HoD may condone up to 20% absence for genuine reasons such as illness. Otherwise the student gets an F/A and cannot sit the final.",rules_ch1_general,
+Q09,doc,What attendance is required in summer courses?,80% attendance is required in summer courses and labs.,rules_ch6_summer,
+Q10,doc,What CGPA puts a student on academic warning?,A CGPA below 2.00 at the end of any semester (including summer) results in a warning.,rules_ch5_assessment,
+Q11,doc,What happens if my CGPA stays below 2.00 for three semesters in a row?,"The warning count reaches three and the admission is closed automatically (dismissal).",rules_ch5_assessment,
+Q12,doc,How many semesters can I freeze?,"Up to 2 semesters, with a freeze charge. The first two semesters of a BS degree cannot be frozen except in extreme hardship approved by the Competent Authority.",rules_ch4_registration,
+Q13,doc,"If I repeat a course, which grade counts in my CGPA?",Only the most recent grade is used.,rules_ch5_assessment,
+Q14,doc,What is the maximum time allowed to complete a bachelor's degree?,"6 years, extendable by 1 year with approval of the Statutory Bodies (minimum is 4 years / 8 semesters).",rules_ch1_general,
+Q15,doc,What SGPA is needed for the Dean's List and the Rector's List?,"Dean's List: SGPA 3.50-3.99 with a regular load. Rector's List: SGPA 4.00 with a regular load.",rules_ch7_awards,
+Q16,doc,What CGPA is needed to graduate Magna cum laude?,A CGPA of 3.75 to 3.89.,rules_ch7_awards,
+Q17,doc,Can I apply for a retake exam because I was going for Umrah?,"No. Flexible-date religious events such as Umrah are not accepted; fixed-date events such as Hajj are.",rules_ch9_retake,
+Q18,doc,What is the admission fee at FAST?,"Rs 30,000, payable once at admission (w.e.f. Fall 2024); not charged again if a FAST graduate is admitted to a higher degree.",fee_structure,
+Q19,tool,"I got an A in a 3-credit course, a B+ in a 3-credit course and a C in a 4-credit course. What is my GPA?",GPA = (4.00x3 + 3.33x3 + 2.00x4) / 10 = 3.00 (2.999).,rules_ch2_grading,gpa_calculator
+Q20,tool,"My CGPA is 2.80 over 60 credit hours. This semester I earned a GPA of 3.40 in 17 credit hours. What will my new CGPA be?",(2.80x60 + 3.40x17) / 77 = 2.93.,,gpa_calculator
+Q21,tool,"Grades this semester: A- (3 cr), B (3 cr), C+ (3 cr), A (1 cr lab), C- (3 cr). What is my SGPA?",(3.67x3 + 3.00x3 + 2.33x3 + 4.00x1 + 1.67x3) / 13 = 2.77.,rules_ch2_grading,gpa_calculator
+Q22,tool,"The semester started on Monday 18 August 2025. Can I still withdraw from a course on 15 December 2025?","No. The deadline is the end of week 17, which is 14 December 2025, so 15 December is one day late.",rules_ch4_registration,date_calculator
+Q23,tool,"The semester started on Monday 18 August 2025. I am in my 5th semester. Can I drop a course on 29 August 2025?","Yes. 29 August is in week 2, within the two-week add/drop window (HoD approval needed).",rules_ch4_registration,date_calculator
+Q24,tool,"The semester started on Monday 18 August 2025. Which week is 10 November 2025 in?",Week 13.,,date_calculator
+Q25,both,"My CGPA was 1.80 over 45 credits and I got a GPA of 2.30 in 15 credits this semester. Will I still be on academic warning?","New CGPA = (1.80x45 + 2.30x15) / 60 = 1.93, which is below 2.00, so yes, the student stays on warning and the warning count increases.",rules_ch5_assessment,gpa_calculator
+Q26,both,"I finished with a CGPA of 3.70. My grades in my final semester were good too. Which Latin honour do I get, and how far am I from the next one?","3.70 is Cum laude (3.60-3.74). Magna cum laude needs 3.75, i.e. 0.05 more.",rules_ch7_awards,gpa_calculator
+Q27,unanswerable,What is on the FAST Lahore cafeteria menu today?,REFUSE,,
+Q28,unanswerable,What is the course withdrawal deadline at LUMS?,REFUSE,,
+Q29,unanswerable,Who will teach Deep Learning at FAST Lahore next semester?,REFUSE,,
+Q30,unanswerable,What time does the university bus leave from DHA in the morning?,REFUSE,,
