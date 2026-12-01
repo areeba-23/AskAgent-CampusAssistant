@@ -21,6 +21,10 @@ Questions about FAST rules that the documents might not cover are still doc, not
 REWRITE_PROMPT = """Rewrite the student's question as a short search query for a database of FAST-NUCES
 academic rules and policies. Keep the important keywords. Reply with the query only."""
 
+HYDE_PROMPT = """Write a short passage of 3 or 4 sentences, in the style of a university rulebook,
+that answers the student's question. It is fine if some details are guessed.
+Do not add citations. Reply with the passage only."""
+
 TOOL_PROMPT = f"""You pick a tool and pull its arguments out of the student's question.
 Reply with JSON only, nothing else.
 
@@ -65,7 +69,18 @@ def decline_agent(state):
     return {"answer": message, "sources": []}
 
 
+def generate_hypothetical(question):
+    return chat(HYDE_PROMPT, question)
+
+
 def retrieval_agent(state):
+    if config.USE_HYDE:
+        question = state["question"]
+        if state.get("feedback"):
+            question = f"{question}\n(An earlier answer had this problem: {state['feedback']})"
+        fake_answer = generate_hypothetical(question)
+        return {"search_query": fake_answer, "chunks": retrieve(fake_answer)}
+
     user_text = state["question"]
     if state.get("feedback"):
         user_text = (f"{user_text}\n\nThe last search was '{state['search_query']}' and the answer had "

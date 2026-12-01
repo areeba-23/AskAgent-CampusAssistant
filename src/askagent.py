@@ -4,12 +4,15 @@ Run:  python -m src.askagent "Can I still withdraw on 15 March?"
 Test: python -m src.askagent --test        (all questions in eval/test_set.csv)
       python -m src.askagent --test Q15 Q22 Q24
       python -m src.askagent --test --resume     (skip ids already in part_b_results.csv)
+Add --hyde anywhere to search with a made-up answer (HyDE):
+      python -m src.askagent --hyde "Can I repeat a course?"
 """
 import csv
 import os
 import sys
 import time
 
+from src import config
 from src.graph import build_graph
 
 app = build_graph()
@@ -80,7 +83,12 @@ def run_test_set(args):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1 and sys.argv[1] == "--test":
-        run_test_set(sys.argv[2:])
+    args = sys.argv[1:]
+    if "--hyde" in args:
+        config.USE_HYDE = True
+        args.remove("--hyde")
+
+    if args and args[0] == "--test":
+        run_test_set(args[1:])
     else:
-        show(run(" ".join(sys.argv[1:]) or "What is the minimum CGPA required to graduate?"))
+        show(run(" ".join(args) or "What is the minimum CGPA required to graduate?"))

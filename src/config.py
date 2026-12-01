@@ -28,6 +28,9 @@ TOP_K = 5
 # without calling the LLM. Tune it on your test set (see eval/check_retrieval.py).
 MIN_SIMILARITY = 0.40
 
+# HyDE: search with a made-up answer instead of the question (turned on with --hyde)
+USE_HYDE = False
+
 # --- LLM (Groq free tier) ---
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 # Check https://console.groq.com/docs/models for currently available models.
