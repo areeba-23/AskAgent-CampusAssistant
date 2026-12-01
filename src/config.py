@@ -31,6 +31,6 @@ MIN_SIMILARITY = 0.40
 # --- LLM (Groq free tier) ---
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 # Check https://console.groq.com/docs/models for currently available models.
-LLM_MODEL = os.getenv("LLM_MODEL", "llama-3.3-70b-versatile")
+LLM_MODEL = os.getenv("LLM_MODEL", "openai/gpt-oss-20b")
 
 REFUSAL = "I don't know based on the available documents."

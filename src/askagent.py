@@ -3,8 +3,10 @@
 Run:  python -m src.askagent "Can I still withdraw on 15 March?"
 Test: python -m src.askagent --test        (all questions in eval/test_set.csv)
       python -m src.askagent --test Q15 Q22 Q24
+      python -m src.askagent --test --resume     (skip ids already in part_b_results.csv)
 """
 import csv
+import os
 import sys
 import time
 
@@ -28,12 +30,31 @@ def show(final):
         print(f"  [{s['n']}] {s['title']}, p.{s['page']}")
 
 
-def run_test_set(wanted_ids):
+RESULTS_FILE = "part_b_results.csv"
+FIELDS = ["id", "type", "question", "reference", "route", "search_query", "tool_result",
+          "retries", "answer", "cited", "verifier_note"]
+
+
+def save_results(results):
+    with open(RESULTS_FILE, "w", newline="", encoding="utf-8-sig") as f:
+        writer = csv.DictWriter(f, fieldnames=FIELDS)
+        writer.writeheader()
+        writer.writerows(results)
+
+
+def run_test_set(args):
+    resume = "--resume" in args
+    wanted_ids = [a for a in args if a != "--resume"]
     rows = list(csv.DictReader(open("eval/test_set.csv", encoding="utf-8")))
     if wanted_ids:
         rows = [r for r in rows if r["id"] in wanted_ids]
 
     results = []
+    if resume and os.path.exists(RESULTS_FILE):
+        results = list(csv.DictReader(open(RESULTS_FILE, encoding="utf-8-sig")))
+        done = {r["id"] for r in results}
+        rows = [r for r in rows if r["id"] not in done]
+
     for r in rows:
         try:
             final = run(r["question"])
@@ -50,15 +71,12 @@ def run_test_set(wanted_ids):
             "retries": final["retry_count"], "answer": final["answer"], "cited": cited,
             "verifier_note": final.get("feedback", ""),
         })
+        save_results(results)   # after every question, so a crash keeps the finished rows
         print(r["id"], r["type"], "->", final["route"], "| retries", final["retry_count"], "|",
               final["answer"][:80].replace("\n", " "))
         time.sleep(2)
 
-    with open("part_b_results.csv", "w", newline="", encoding="utf-8-sig") as f:
-        writer = csv.DictWriter(f, fieldnames=list(results[0].keys()))
-        writer.writeheader()
-        writer.writerows(results)
-    print("saved part_b_results.csv")
+    print("saved", RESULTS_FILE)
 
 
 if __name__ == "__main__":

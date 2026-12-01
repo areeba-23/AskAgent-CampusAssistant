@@ -16,7 +16,9 @@ Answer ONLY using the numbered context passages below.
 - Withdrawing from a COURSE is different from withdrawing from the UNIVERSITY or programme.
   Fee-refund schedules for leaving the university do not apply to course withdrawal.
 - If a FAST-NUCES rule and an HEC policy disagree, give the FAST-NUCES rule, since it is what applies to FAST students.
-- Do not use outside knowledge. Be concise.
+- Include every detail from the passages that the question asks for (numbers, credit hours, thresholds,
+  conditions, exceptions). Never drop a supported detail to save space.
+- Do not use outside knowledge. Be concise, but never at the cost of the rule above.
 - Write plain text only: no LaTeX, and cite only as [1], [2]."""
 
 MAX_PER_DOC = 2      # at most this many chunks from any one document
