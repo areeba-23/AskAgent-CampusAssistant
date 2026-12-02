@@ -1,0 +1,324 @@
+{
+ "V2:Q01": [
+  "nu_grading::0",
+  "prospectus_rules::3",
+  "rules_ch2_grading::4",
+  "rules_ch10_genai::23",
+  "rules_ch2_grading::2"
+ ],
+ "V2:Q02": [
+  "rules_ch5_assessment::0",
+  "rules_ch3_admission::0",
+  "student_hb_academic::0",
+  "rules_ch2_grading::4",
+  "rules_ch2_grading::2"
+ ],
+ "V2:Q03": [
+  "rules_ch4_registration::9",
+  "rules_ch4_registration::7",
+  "student_hb_academic::13",
+  "prospectus_rules::9",
+  "academic_calendar::0"
+ ],
+ "V2:Q04": [
+  "rules_ch4_registration::9",
+  "rules_ch4_registration::7",
+  "prospectus_rules::9",
+  "prospectus_rules::10",
+  "student_hb_academic::13"
+ ],
+ "V2:Q05": [
+  "hec_fee_refund::7",
+  "hec_fee_refund::8",
+  "fee_structure::2",
+  "rules_ch4_registration::9",
+  "student_hb_financial::4"
+ ],
+ "V2:Q06": [
+  "rules_ch4_registration::9",
+  "hec_fee_refund::8",
+  "nu_financial_rules::4",
+  "scholarships::1",
+  "rules_ch4_registration::7"
+ ],
+ "V2:Q07": [
+  "rules_ch4_registration::9",
+  "student_hb_academic::15",
+  "student_hb_academic::13",
+  "rules_ch3_admission::2",
+  "rules_ch4_registration::7"
+ ],
+ "V2:Q08": [
+  "student_hb_other::9",
+  "rules_ch1_general::8",
+  "rules_ch9_retake::2",
+  "prospectus_rules::0",
+  "student_hb_academic::12"
+ ],
+ "V2:Q09": [
+  "rules_ch6_summer::1",
+  "rules_ch1_general::8",
+  "rules_ch6_summer::0",
+  "prospectus_rules::13",
+  "prospectus_rules::18"
+ ],
+ "V2:Q10": [
+  "rules_ch5_assessment::1",
+  "rules_ch5_assessment::2",
+  "prospectus_rules::11",
+  "rules_ch3_admission::6",
+  "rules_ch3_admission::4"
+ ],
+ "V2:Q11": [
+  "rules_ch5_assessment::2",
+  "rules_ch5_assessment::1",
+  "rules_ch2_grading::1",
+  "rules_ch2_grading::5",
+  "nu_grading::4"
+ ],
+ "V2:Q12": [
+  "rules_ch4_registration::8",
+  "prospectus_rules::17",
+  "rules_ch4_registration::6",
+  "rules_ch1_general::4",
+  "rules_ch1_general::7"
+ ],
+ "V2:Q13": [
+  "rules_ch5_assessment::3",
+  "prospectus_rules::16",
+  "rules_ch2_grading::5",
+  "rules_ch2_grading::3",
+  "nu_grading::1"
+ ],
+ "V2:Q14": [
+  "rules_ch1_general::9",
+  "rules_ch2_grading::0",
+  "hec_ugep::29",
+  "hec_ugep::5",
+  "prospectus_rules::29"
+ ],
+ "V2:Q15": [
+  "rules_ch7_awards::3",
+  "rules_ch7_awards::2",
+  "prospectus_rules::12",
+  "prospectus_rules::6",
+  "hec_ugep::34"
+ ],
+ "V2:Q16": [
+  "rules_ch7_awards::0",
+  "rules_ch7_awards::1",
+  "prospectus_rules::7",
+  "rules_ch3_admission::6",
+  "prospectus_rules::8"
+ ],
+ "V2:Q17": [
+  "rules_ch9_retake::0",
+  "rules_ch9_retake::2",
+  "student_hb_academic::12",
+  "student_hb_academic::4",
+  "rules_ch3_admission::0"
+ ],
+ "V2:Q18": [
+  "admissions_faq::1",
+  "rules_ch3_admission::2",
+  "admissions_faq::2",
+  "rules_ch3_admission::0",
+  "student_hb_financial::1"
+ ],
+ "V2:Q25": [
+  "rules_ch3_admission::6",
+  "rules_ch2_grading::1",
+  "rules_ch5_assessment::1",
+  "rules_ch2_grading::5",
+  "rules_ch3_admission::4"
+ ],
+ "V2:Q26": [
+  "rules_ch7_awards::0",
+  "rules_ch7_awards::2",
+  "rules_ch3_admission::6",
+  "admissions_faq::11",
+  "prospectus_rules::6"
+ ],
+ "V2:Q28": [
+  "rules_ch4_registration::9",
+  "rules_ch4_registration::7",
+  "prospectus_rules::9",
+  "prospectus_rules::10",
+  "rules_ch6_summer::3"
+ ],
+ "V2:Q29": [
+  "rules_ch10_genai::36",
+  "rules_ch10_genai::23",
+  "student_hb_other::40",
+  "hec_ugep::37",
+  "student_hb_other::37"
+ ],
+ "V2:Q30": [
+  "rules_ch9_retake::3",
+  "student_hb_other::40",
+  "student_hb_conduct::2",
+  "student_hb_other::9",
+  "admissions_faq::3"
+ ],
+ "V3:Q01": [
+  "rules_ch2_grading::1",
+  "prospectus_rules::3",
+  "nu_grading::0",
+  "rules_ch2_grading::2",
+  "prospectus_rules::5"
+ ],
+ "V3:Q02": [
+  "nu_grading::6",
+  "nu_grading::3",
+  "rules_ch2_grading::2",
+  "rules_ch2_grading::1",
+  "rules_ch5_assessment::4"
+ ],
+ "V3:Q03": [
+  "rules_ch4_registration::9",
+  "rules_ch4_registration::8",
+  "student_hb_academic::13",
+  "hec_fee_refund::8",
+  "prospectus_rules::9"
+ ],
+ "V3:Q04": [
+  "rules_ch4_registration::9",
+  "rules_ch4_registration::7",
+  "prospectus_rules::10",
+  "hec_fee_refund::8",
+  "prospectus_rules::9"
+ ],
+ "V3:Q05": [
+  "rules_ch4_registration::9",
+  "hec_fee_refund::8",
+  "fee_structure::2",
+  "hec_fee_refund::11",
+  "rules_ch4_registration::7"
+ ],
+ "V3:Q06": [
+  "rules_ch4_registration::9",
+  "nu_financial_rules::4",
+  "hec_fee_refund::8",
+  "rules_ch4_registration::7",
+  "prospectus_rules::14"
+ ],
+ "V3:Q07": [
+  "student_hb_academic::15",
+  "student_hb_academic::13",
+  "rules_ch4_registration::9",
+  "rules_ch4_registration::7",
+  "rules_ch6_summer::0"
+ ],
+ "V3:Q08": [
+  "student_hb_other::9",
+  "rules_ch1_general::7",
+  "rules_ch1_general::3",
+  "rules_ch2_grading::0",
+  "rules_ch8_honesty::0"
+ ],
+ "V3:Q09": [
+  "rules_ch1_general::8",
+  "rules_ch6_summer::3",
+  "rules_ch6_summer::1",
+  "rules_ch1_general::4",
+  "student_hb_other::9"
+ ],
+ "V3:Q10": [
+  "rules_ch5_assessment::2",
+  "nu_grading::4",
+  "rules_ch5_assessment::1",
+  "prospectus_rules::11",
+  "nu_grading::3"
+ ],
+ "V3:Q11": [
+  "rules_ch5_assessment::2",
+  "rules_ch5_assessment::0",
+  "nu_grading::4",
+  "rules_ch3_admission::8",
+  "student_hb_financial::8"
+ ],
+ "V3:Q12": [
+  "rules_ch4_registration::8",
+  "rules_ch4_registration::6",
+  "prospectus_rules::17",
+  "rules_ch1_general::4",
+  "prospectus_rules::18"
+ ],
+ "V3:Q13": [
+  "rules_ch2_grading::1",
+  "rules_ch5_assessment::3",
+  "rules_ch2_grading::5",
+  "rules_ch5_assessment::2",
+  "prospectus_rules::6"
+ ],
+ "V3:Q14": [
+  "rules_ch2_grading::0",
+  "rules_ch1_general::9",
+  "prospectus_rules::29",
+  "rules_ch4_registration::8",
+  "hec_ugep::30"
+ ],
+ "V3:Q15": [
+  "rules_ch7_awards::3",
+  "prospectus_rules::6",
+  "prospectus_rules::12",
+  "nu_grading::0",
+  "nu_grading::1"
+ ],
+ "V3:Q16": [
+  "rules_ch2_grading::1",
+  "prospectus_rules::6",
+  "rules_ch2_grading::3",
+  "nu_grading::2",
+  "rules_ch7_awards::0"
+ ],
+ "V3:Q17": [
+  "rules_ch9_retake::2",
+  "student_hb_academic::12",
+  "student_hb_academic::11",
+  "rules_ch9_retake::0",
+  "prospectus_rules::16"
+ ],
+ "V3:Q18": [
+  "fee_structure::0",
+  "fee_structure::1",
+  "student_hb_financial::12",
+  "hec_fee_refund::11",
+  "student_hb_financial::4"
+ ],
+ "V3:Q25": [
+  "rules_ch5_assessment::2",
+  "rules_ch5_assessment::1",
+  "nu_grading::4",
+  "rules_ch2_grading::1",
+  "prospectus_rules::11"
+ ],
+ "V3:Q26": [
+  "rules_ch7_awards::0",
+  "rules_ch7_awards::1",
+  "rules_ch2_grading::1",
+  "prospectus_rules::6",
+  "prospectus_rules::7"
+ ],
+ "V3:Q28": [
+  "rules_ch4_registration::9",
+  "rules_ch4_registration::8",
+  "prospectus_rules::9",
+  "student_hb_academic::13",
+  "prospectus_rules::10"
+ ],
+ "V3:Q29": [
+  "student_hb_academic::13",
+  "rules_ch1_general::1",
+  "rules_ch6_summer::0",
+  "rules_ch10_genai::25",
+  "rules_ch1_general::6"
+ ],
+ "V3:Q30": [
+  "rules_ch9_retake::3",
+  "student_hb_academic::15",
+  "rules_ch1_general::3",
+  "student_hb_academic::13",
+  "rules_ch1_general::6"
+ ]
+}

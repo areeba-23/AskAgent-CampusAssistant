@@ -1,0 +1,12 @@
+﻿version,id,answer,judge_correctness,judge_faithfulness,my_correctness,my_faithfulness,notes
+V2,Q01,An A‑ carries 3.67 grade points at FAST‑NUCES. [2][3],5,5,,,
+V2,Q02,"D is a passing grade, while C‑ and D+ are not listed as passing grades. [5]",1,1,,,
+V2,Q05,"No. According to the FAST‑NUCES UG Academic Rules, a fee is not refunded for a withdrawn course. [4]",5,5,,,
+V2,Q07,You can add or drop a course only within the first two weeks of the semester’s commencement. [1][2],4,5,,,
+V2,Q15,"Dean’s List: an SGPA of **3.50 to 3.99** is required. [1]  
+Rector’s List: an SGPA of **4.00** (with at least **30 credit hours** in the semester) is required. [2]",5,5,,,
+V2,Q18,I don't know based on the available documents.,1,1,,,
+V2,Q22,"No. withdraw closed at the end of week 17 (2025-12-14), so 2025-12-15 is 1 day(s) late.",5,5,,,
+V2,Q23,"Yes. 2025-08-29 is in week 2, and withdraw is open until the end of week 17 (2025-12-14).",5,5,,,
+V2,Q25,"Yes. Your new CGPA of 1.93 is below the minimum 2.00 required to avoid an academic warning, so a warning will be issued at the end of the semester. [5][3]",5,5,,,
+V2,Q28,I don't know based on the available documents.,5,1,,,

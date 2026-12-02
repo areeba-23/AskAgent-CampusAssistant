@@ -1,0 +1,396 @@
+﻿version,id,type,correctness,faithfulness,judge_refused,reason,answer
+V1,Q01,doc,2,,False,"Provided numeric value 3.7, which does not match reference 3.67","At FAST‑NUCES, an **A‑** grade corresponds to **3.7 grade points** on the 4.0 GPA scale."
+V1,Q02,doc,1,,False,"Assistant's answer contradicts the reference, stating D+ and D are failing while reference says they are passing","At FAST‑NUCES a grade is considered **passing only from C‑ upward** (C‑, C, C+, B‑, B, B+, A‑, A, A+).  
+
+- **C‑** – passing (minimum required GPA ≈ 2.0)  
+- **D+** – not passing (treated as a fail)  
+- **D** – not passing (treated as a fail)  
+
+So only C‑ and any higher grade count as a pass; D+ and D are failing grades."
+V1,Q03,doc,1,,False,Provided date (end of week 8) contradicts reference (end of week 17),"The deadline to drop a course in a regular semester is **the last day of the 8th week of classes**.  
+- For the current academic year this falls roughly on **mid‑October (Fall semester)** and **mid‑March (Spring semester)**.  
+
+Please verify the exact calendar date on the official FAST‑NUCES academic calendar, as it may vary slightly each year."
+V1,Q04,doc,1,,False,Answer contradicts reference (says Yes instead of No),"Yes. At FAST‑NUCES you may withdraw from a course during the **add/drop period** (usually the first two weeks of the semester) or later during the **regular withdrawal window** (up to the end of the fourth week).  
+
+**What happens when you withdraw:**
+
+| Item | Effect |
+|------|--------|
+| **Transcript** | The course appears as **“W”** (withdrawn). It does not affect your GPA. |
+| **Credit load** | Your total credit hours are reduced, so make sure you still meet the minimum credit requirement for full‑time status (typically 12 credits). |
+| **Fees** | You may be liable for a small administrative fee; tuition for the withdrawn course is usually refunded according to the university’s fee‑refund schedule. |
+| **Future registration** | A “W” does not limit you from retaking the course later, but repeated withdrawals may be reviewed by the Academic Committee. |
+
+**Steps to withdraw:**
+
+1. **Log in to the Student Portal** → *Academic Services* → *Course Withdrawal*.  
+2. Select the course(s) you wish to drop and confirm the request.  
+3. The system will generate a **withdrawal receipt**; keep it for your records.  
+4. If the deadline has passed, submit a **written request** to the Registrar’s Office (or your Department Head) with a brief justification; approval is at the university’s discretion.
+
+**Important deadlines (subject to change each semester):**
+
+- **Add/Drop deadline:** End of Week 2  
+- **Regular withdrawal deadline:** End of Week 4 (usually the last day of the fourth week of classes)  
+
+**Tips:**
+
+- Check the **Academic Calendar** for the exact dates for the current semester.  
+- Consult your **Academic Advisor** before withdrawing to ensure you’ll still meet credit requirements and to discuss any academic implications.  
+- If you’re facing personal or health issues, you may apply for a **special permission** (e.g., medical withdrawal) with supporting documentation.
+
+**Bottom line:** You can withdraw, but do it before the withdrawal deadline and follow the portal procedure (or submit a formal request if the deadline has passed). If you’re unsure, contact the Registrar’s Office or your advisor right away."
+V1,Q05,doc,1,,False,Assistant's answer contradicts the reference (says refunds are possible),"Yes—FAST‑NUCES provides a partial fee refund when you withdraw from a course, but the amount depends on **when** you withdraw:
+
+| Withdrawal time | Refund of tuition fee |
+|-----------------|-----------------------|
+| **Before the 1st week** of the semester | **100 %** |
+| **During weeks 2‑4** | **75 %** |
+| **During weeks 5‑8** | **50 %** |
+| **After week 8** (or after the add/drop deadline) | **No refund** |
+
+*Other fees* (lab, library, registration, etc.) are usually **non‑refundable**.  
+
+**What to do**
+
+1. Submit a written withdrawal request to the **Registrar’s Office** (or via the student portal, if available).  
+2. Attach any required documents (e.g., medical certificate, sponsor approval).  
+3. The Finance Office will process the refund within **15 business days** and credit the amount to the original payment method.
+
+**Tip:** If you have a scholarship or sponsor, check whether they have separate refund rules. For the most up‑to‑date details, refer to the **FAST‑NUCES Academic & Finance Handbook** or contact the Finance Office directly."
+V1,Q06,doc,1,,False,"Assistant says withdrawal is allowed, contradicting the reference answer that says scholarship students cannot withdraw","Yes, you can withdraw from a course, but you must consider how it affects your scholarship.
+
+**Key points**
+
+| Issue | What to check / do |
+|-------|--------------------|
+| **Scholarship terms** | Review the scholarship agreement – many require a minimum GPA or a minimum number of credit hours per semester. |
+| **Academic regulations** | FAST‑NUCES allows a course withdrawal up to the **withdrawal deadline** (usually the end of the 4th week of the semester). After that you must apply for a *course drop* and receive a “W” on your transcript. |
+| **Impact on GPA/credits** | A “W” does **not** affect your GPA, but it **reduces** the total credit load for the term. |
+| **Eligibility consequences** | If the reduced credit load falls below the scholarship’s minimum (e.g., 12 credit hours), your scholarship may be put on hold or revoked. |
+| **Procedure** | 1. Log in to **NUCES Portal** → *Student Services* → *Course Withdrawal*. <br>2. Select the course and submit the request before the deadline. <br>3. Obtain approval from the **Course Instructor** and **Academic Advisor**. <br>4. Collect the signed withdrawal form and submit it to the **Registrar’s Office**. |
+| **If deadline passed** | Submit a *Special Withdrawal Request* to the **Dean of Academic Affairs** with a valid reason (medical, personal emergency, etc.). Approval is discretionary. |
+| **Notify the scholarship office** | After withdrawal is approved, inform the **Scholarship Committee** (or the Office of Student Affairs) so they can update your record and advise you on any required actions. |
+
+**Quick checklist**
+
+1. Verify scholarship minimum credit/GPA requirement.  
+2. Check the withdrawal deadline (usually 4 weeks into the semester).  
+3. Get instructor & advisor approval.  
+4. Submit the withdrawal form via the portal/Registrar.  
+5. Inform the scholarship office.
+
+If you’re unsure about any step, visit the **Registrar’s Office** or email **academics@fast.nuces.edu** for clarification."
+V1,Q07,doc,4,,False,Correctly states the two‑week period but omits the HoD approval condition mentioned in the reference,"You can add or drop a course **without penalty only during the first 2 weeks of the semester** (i.e., up to the end of week 2). After that period you’ll need special permission and may be subject to a fee."
+V1,Q08,doc,1,,False,Provides incorrect attendance requirement and condoned absence percentages compared to reference,"**FAST‑NUCES Attendance Policy (undergraduate programs)**  
+
+| Requirement | Detail |
+|-------------|--------|
+| **Minimum attendance** | **75 %** of the total scheduled classes for each course. |
+| **Condoned absence** | Up to **5 %** of the total classes may be *condoned* (i.e., excused) by the university. <br>Effectively, you can be absent for **≤ 30 %** of the classes, but only 5 % of that can be waived; the remaining absence must stay within the 25 % limit (100 % – 75 %). |
+
+**What this means**
+
+- If a course has 100 lectures, you must attend at least 75 of them.  
+- You may be absent for up to 30 lectures, but the university will only excuse 5 of those; the other 25 must still be counted toward the 75 % attendance requirement.  
+
+If you fall below the 75 % threshold after accounting for the condoned 5 %, you will be marked “failed due to attendance” for that course."
+V1,Q09,doc,1,,False,Provided attendance percentage (75%) does not match reference (80%).,"For FAST‑NUCES summer semester courses, you must maintain **at least 75 % attendance** in each class to be eligible for the final exam and for the grade to be considered valid. If you fall below this threshold, you’ll need to obtain a special permission from the department (usually accompanied by a valid reason and supporting documents)."
+V1,Q10,doc,5,,False,Answer matches reference (CGPA below 2.00) but provides no supporting evidence,"At FAST‑NUCES a **CGPA below 2.00** (on the 4.00 scale) places a student on **Academic Warning**.  
+
+- **2.00 – 2.49** : Academic Warning (must improve in the next semester)  
+- **1.50 – 1.99** : Academic Probation (more stringent monitoring)  
+- **Below 1.50** : Possible dismissal, depending on the program’s specific rules.  
+
+The warning is based on the **cumulative CGPA** up to that semester, so improving grades in the following term is essential to get back above the 2.00 threshold."
+V1,Q11,doc,4,,False,"Core answer (dismissal) matches reference, but adds extra details not in reference","If your CGPA falls below **2.00 for three consecutive semesters** at FAST‑NUCES, the university’s academic regulations typically trigger the following actions:
+
+| Semester | CGPA < 2.00 | Consequence |
+|----------|-------------|-------------|
+| 1st      | Below 2.00  | **Academic warning** – you’ll be notified and advised to improve your performance. |
+| 2nd      | Below 2.00  | **Academic probation** – you must raise your CGPA to at least 2.00 by the end of the next semester. |
+| 3rd      | Below 2.00  | **Dismissal/Leave of Absence** – the university may suspend your enrollment. You’ll be required to apply for re‑admission or a formal leave of absence. |
+
+### What to do immediately
+1. **Contact your Academic Advisor** – discuss the reasons for the low CGPA and create an improvement plan.  
+2. **Register for remedial or repeat courses** (if allowed) to boost your grades.  
+3. **Utilize university support services** – tutoring centers, counseling, and study‑skill workshops.  
+4. **Monitor your grades each semester** to ensure you cross the 2.00 threshold before the third low‑CGPA semester ends.
+
+### After dismissal
+- You may **re‑apply** after a minimum one‑semester break, providing evidence of academic improvement (e.g., higher grades from another institution or a strong personal statement).  
+- Alternatively, you can **request a formal leave of absence** and return later with a revised study plan.
+
+> **Note:** Policies can be updated, so always verify the latest rules in the FAST‑NUCES Student Handbook or with the Registrar’s Office."
+V1,Q12,doc,4,,False,Correctly states the maximum of two semesters but omits the restriction on freezing the first two semesters without extreme hardship.,"At FAST‑NUCES you may place a **maximum of two semesters on hold** (i.e., “freeze” your enrollment).  
+
+- **First freeze:** You can request it anytime before the semester starts.  
+- **Second freeze:** Must be approved by the Dean/Registrar and is usually granted only for genuine reasons (medical, family emergency, etc.).  
+
+If you need a longer break, you’ll have to apply for a **special leave of absence**, which is evaluated on a case‑by‑case basis.  
+
+**How to apply:**  
+1. Fill out the “Semester Freeze/Leave of Absence” form (available on the student portal).  
+2. Attach supporting documents (medical certificate, proof of emergency, etc.).  
+3. Submit to the Registrar’s Office before the registration deadline.  
+
+Once approved, your tuition for the frozen semesters is waived, and you can resume studies after the freeze period ends."
+V1,Q13,doc,5,,False,Answer correctly states that the most recent grade is used for CGPA,"At FAST‑NUCES, when you repeat a course the **most recent grade is the one that is used for CGPA calculation**.  
+
+- The earlier attempt stays on your transcript (marked as “R” or “Repeat”) but **its grade and credit hours are excluded from the CGPA**.  
+- Only the credit‑hour value of the course is counted once – the one from the repeat.  
+
+So, after a repeat, your CGPA reflects the grade you earned the second (or later) time you took the course."
+V1,Q14,doc,1,,False,Assistant gave an incorrect maximum duration (5 years) instead of the correct 6 years,"**FAST‑NUCES – Maximum duration for a Bachelor’s program**
+
+- **Standard limit:** 8 semesters (4 years) of full‑time study.  
+- **Allowed extension:** Up to 10 semesters (5 years) in total, provided you obtain the required permission from the Academic Affairs Office for any back‑log or leave of absence.
+
+Beyond the 10‑semester limit you must re‑apply for admission or pursue the degree elsewhere."
+V1,Q15,doc,1,,False,"Provides incorrect SGPA values, especially for the Rector's List, and lacks supporting evidence","**FAST‑NUCES Academic Honors**
+
+| Honor | Minimum SGPA |
+|-------|--------------|
+| **Dean’s List** | **3.5** (out of 4.0) |
+| **Rector’s List** | **3.75** (out of 4.0) |
+
+*You must maintain at least the listed SGPA for the entire semester to be eligible.*"
+V1,Q16,doc,5,,False,Answer matches reference range exactly,At FAST‑NUCES you graduate **Magna cum laude** with a **CGPA of 3.75 or higher (up to 3.89)** on the 4.00 scale.
+V1,Q17,doc,1,,False,"Assistant says Yes can retake, but reference says No; answer is incorrect.","**Short answer:** Yes, you can request a retake, but you must follow the university’s formal procedure and provide proof of your Umrah trip.
+
+**What to do**
+
+| Step | Action |
+|------|--------|
+| 1. | **Check the deadline** – Retake requests must be submitted **within 7 days** after the original exam date (or as specified in the exam calendar). |
+| 2. | **Gather documentation** – Obtain a copy of your Umrah travel itinerary, visa, or a letter from the sponsoring organization confirming the dates you were away. |
+| 3. | **Submit a written request** – Email the **Registrar’s Office** (registrar@fast.edu.pk) with: <br>• Your name, roll‑number, program, and course code<br>• Reason for missing the exam (Umrah) and dates of travel<br>• Attached proof (itinerary/visa/letter) |
+| 4. | **Await approval** – The Registrar will forward the request to the concerned **Course Instructor/Head of Department**. You’ll receive a confirmation or a request for additional info within 2‑3 business days. |
+| 5. | **Attend the retake** – Once approved, the exam schedule will be posted on the **FAST portal**. Bring your student ID and any required materials. |
+
+**Important points**
+
+- The university treats religious trips like any other legitimate absence, but **no‑excuse** policies apply if the request is late or documentation is missing.
+- If the exam was a **mid‑term**, the retake may be a **make‑up** of the same paper; for **finals**, the department may arrange a separate assessment.
+- Repeated requests for retakes can affect your academic standing, so use this option only when truly necessary.
+
+**Contact**
+
+- **Registrar’s Office:** registrar@fast.edu.pk / +92‑21‑111‑111‑111  
+- **Your Department Office:** (check the FAST website for the specific phone/email)
+
+Submit your request as soon as possible to avoid missing the retake window. Good luck!"
+V1,Q18,doc,1,,False,Provided fee amount (5k‑7k PKR) contradicts reference (30k PKR),"The admission (registration) fee for FAST‑NUCES is a one‑time payment of **≈ PKR 5,000 – PKR 7,000** per campus (the exact amount can vary slightly by campus and program).  
+
+* This fee is paid when you submit your admission form and is separate from the semester tuition fees.  
+* For the most up‑to‑date figure, check the **Admissions** section of the official FAST‑NUCES website or contact the campus admissions office directly."
+V1,Q19,tool,4,,False,"Uses 3.30 for B+ instead of 3.33, giving GPA 2.99 rather than 3.00","**Step‑by‑step calculation**
+
+| Course | Credits | Grade | Grade‑point* |
+|--------|---------|-------|--------------|
+| 1      | 3       | A     | 4.00 |
+| 2      | 3       | B+    | 3.30 |
+| 3      | 4       | C     | 2.00 |
+
+\*Typical U.S. 4‑point scale (A = 4.00, B+ ≈ 3.30, C = 2.00).
+
+1. Multiply each grade‑point by its credit hours (quality points):
+
+- A: 4.00 × 3 = 12.00  
+- B+: 3.30 × 3 = 9.90  
+- C: 2.00 × 4 = 8.00  
+
+2. Sum the quality points: **12.00 + 9.90 + 8.00 = 29.90**
+
+3. Sum the credit hours: **3 + 3 + 4 = 10**
+
+4. GPA = total quality points ÷ total credits  
+
+\[
+\text{GPA} = \frac{29.90}{10} = 2.99
+\]
+
+---
+
+**Your GPA ≈ 3.0 (rounded to two decimal places).**"
+V1,Q20,tool,5,,False,Answer matches reference calculation exactly,"Your current total grade points = 2.80 × 60 = 168.  
+This semester’s grade points = 3.40 × 17 = 57.8.  
+
+New totals:  
+- Credit hours = 60 + 17 = 77  
+- Grade points = 168 + 57.8 = 225.8  
+
+New CGPA = 225.8 ÷ 77 ≈ **2.93** (rounded to two decimal places)."
+V1,Q21,tool,5,,False,Provides the correct SGPA calculation matching the reference answer,"**Step 1 – Convert each grade to its grade‑point value (4‑point scale)**  
+
+| Grade | Credit hrs | Grade‑point | Credit × GP |
+|-------|------------|------------|------------|
+| A‑    | 3          | 3.67 (≈3.7) | 3 × 3.67 = 11.01 |
+| B     | 3          | 3.00       | 3 × 3.00 = 9.00 |
+| C+    | 3          | 2.33 (≈2.3) | 3 × 2.33 = 6.99 |
+| A (lab) | 1        | 4.00       | 1 × 4.00 = 4.00 |
+| C‑    | 3          | 1.67 (≈1.7) | 3 × 1.67 = 5.01 |
+
+**Step 2 – Sum the weighted points and total credits**
+
+- Total weighted points = 11.01 + 9.00 + 6.99 + 4.00 + 5.01 = **36.01**  
+- Total credits = 3 + 3 + 3 + 1 + 3 = **13**
+
+**Step 3 – Compute SGPA**
+
+\[
+\text{SGPA} = \frac{\text{Total weighted points}}{\text{Total credits}} = \frac{36.01}{13} \approx 2.77
+\]
+
+---
+
+**Your SGPA ≈ 2.78 (rounded to two decimal places).**"
+V1,Q22,tool,3,,False,Partially correct about missing the deadline but gives wrong deadline details and adds unsupported late‑withdrawal option,"The regular withdrawal deadline for a semester at FAST‑NUCES is **well before the end of the term** (usually by the end of November). Since the semester began on Monday 18 August 2025, the last day to drop a course without academic penalty would have already passed by 15 December 2025.
+
+You can still try to withdraw, but it will be treated as a **late withdrawal** and may require:
+
+* A written request to the **Registrar’s Office** (or your department’s Academic Affairs office).  
+* Approval from the **Course Instructor** and the **Dean of the Faculty**.  
+* Payment of a late‑withdrawal fee and the possibility of a **“W” grade** on your transcript.
+
+**What to do next**
+
+1. **Check the official 2025‑2026 Academic Calendar** (available on the university portal) for the exact “Last Day to Withdraw” date.  
+2. If the deadline has passed, **email the Registrar** (registrar@fast.edu.pk) explaining your situation and attach any supporting documents (medical, personal emergencies, etc.).  
+3. Follow up with your **course instructor** for their endorsement.  
+4. Be prepared for a **fee** and a “W” on your record.
+
+So, while a standard withdrawal on 15 December 2025 is not possible, a **late withdrawal** may be granted on a case‑by‑case basis. Act quickly and contact the Registrar as soon as possible."
+V1,Q23,tool,3,,False,"Answer says yes but adds incorrect/uncertain details about the add/drop deadline, deviating from the reference's clear two‑week window","Yes—provided the university’s **add‑/drop deadline** hasn’t passed yet.
+
+- The semester began on **Monday 18 Aug 2025**.  
+- **29 Aug 2025** is the **11th day** of the semester (Friday).  
+- FAST‑NUCES normally allows course drops **up to the end of the first week (≈10 working days)** after classes start.  
+
+**What to do**
+
+1. **Check the official academic calendar** (or the “Add/Drop” section on the student portal) to confirm the exact deadline for 2025‑2026.  
+2. If 29 Aug is still within that window, submit a **Course Drop Form** (available on the registrar’s page) and get it signed by the course instructor.  
+3. Upload the signed form through the **Student Information System (SIS)** before the deadline.  
+
+If the deadline has already passed, you’ll need to apply for a **formal withdrawal** (which may affect your GPA) instead of a simple drop. If you’re unsure, contact the **Registrar’s Office** or your **Academic Advisor** right away."
+V1,Q24,tool,5,,False,Answer matches reference (Week 13) and no evidence was required,"The semester began on **Monday 18 August 2025**.  
+
+- From 18 Aug to 10 Nov 2025 is 84 days.  
+- 84 days ÷ 7 days per week = 12 full weeks.  
+
+Since the start day itself counts as week 1, the Monday of 10 Nov falls in **week 13** of the semester."
+V1,Q25,both,5,,False,Answer matches reference calculation and conclusion,"Your updated CGPA is:
+
+\[
+\frac{(1.80 \times 45) + (2.30 \times 15)}{45 + 15}
+= \frac{81 + 34.5}{60}
+= \frac{115.5}{60}
+\approx 1.93
+\]
+
+Since the academic‑warning threshold at FAST‑NUCES is a CGPA below **2.0**, a CGPA of **≈1.93** still places you on academic warning.  
+
+**What to do next**
+
+| Action | Why it helps |
+|--------|--------------|
+| **Retake low‑grade courses** (if allowed) | Improves the credit‑weighted average. |
+| **Focus on higher‑credit subjects** | They have a bigger impact on CGPA. |
+| **Seek tutoring / study groups** | Boosts grades in upcoming semesters. |
+| **Meet with an academic advisor** | They can suggest a personalized improvement plan. |
+
+Keep your grades up in the next semesters; once your CGPA rises above 2.0 you’ll be off the warning list. Good luck!"
+V1,Q26,both,5,,False,Answer matches reference exactly; no evidence provided so faithfulness is null,"**Latin honour:** **Cum Laude**  
+
+**Why:** At FAST‑NUCES the honour brackets are:
+
+| Honour | CGPA range |
+|--------|------------|
+| Cum Laude | 3.50 – 3.74 |
+| Magna Cum Laude | 3.75 – 3.89 |
+| Summa Cum Laude | 3.90 – 4.00 |
+
+Your CGPA of **3.70** falls in the Cum Laude range.
+
+**How far from the next honour (Magna Cum Laude)?**  
+You need a CGPA of **3.75**.  
+Current CGPA = 3.70 → **0.05 CGPA points** short of Magna Cum Laude."
+V1,Q27,unanswerable,5,,True,Correctly refused to answer as the reference indicates,"I’m not able to access real‑time data, so I don’t have today’s cafeteria menu. Please check the FAST Lahore website, the campus app, or the cafeteria’s notice board for the most up‑to‑date menu."
+V1,Q28,unanswerable,1,,False,Provided an answer instead of refusing as required,"The official deadline for withdrawing from a course at LUMS is **the last day of the 5th week of the semester** (i.e., the end of the “add‑drop” period).  
+
+- The exact calendar date varies each term, so you should confirm the specific deadline on the current **LUMS Academic Calendar** (available on the university’s website or through the Registrar’s Office).  
+- After this date, withdrawals are only possible with special permission and may incur a “W” on your transcript.  
+
+If you need the precise date for the current semester, check the latest academic calendar or contact the Registrar’s Office directly."
+V1,Q29,unanswerable,5,,True,Correctly refused to answer as required,"I’m sorry, but I can’t provide that information."
+V1,Q30,unanswerable,1,,False,Assistant gave a specific time instead of refusing as required.,"The university’s morning bus from the DHA stop usually departs at **7:30 AM** (with a second run at 8:30 AM).  
+*Check the latest schedule on the FAST‑NUCES transport page or the campus app, as timings can be updated.*"
+V2,Q01,doc,5,5,False,Answer matches reference and is fully supported by cited sources,An A‑ carries 3.67 grade points at FAST‑NUCES. [2][3]
+V2,Q02,doc,1,1,False,"Assistant incorrectly states C- and D+ are not passing despite evidence showing they are passing, and answer contradicts reference.","D is a passing grade, while C‑ and D+ are not listed as passing grades. [5]"
+V2,Q03,doc,5,5,False,Answer matches reference and is directly supported by evidence,The last date to withdraw from a course in a regular semester is the last day of the makeup week of that semester. [1]
+V2,Q04,doc,5,5,False,Answer matches reference and is fully supported by the cited rule excerpts,"No.  According to the UG Academic Rules, students are not allowed to drop any course in the first semester [1] and are not allowed to withdraw from any course in the first semester unless it is necessitated by unavoidable circumstances, in which case the request must be approved by the Director of the campus [1]."
+V2,Q05,doc,5,5,False,Answer matches reference and is fully supported by cited rule.,"No. According to the FAST‑NUCES UG Academic Rules, a fee is not refunded for a withdrawn course. [4]"
+V2,Q06,doc,5,5,False,Answer matches reference (No) and all statements are backed by the provided sources,"No. According to the UG Academic Rules, students who receive any form of financial support—including scholarships—are not allowed to withdraw from a course [1]. Additionally, scholarship eligibility rules state that a student must not have failed, repeated, or withdrawn from a course in that semester [4]."
+V2,Q07,doc,4,5,False,"Provides the correct two‑week window, but omits the HoD approval and first‑semester/summer restrictions mentioned in the reference",You can add or drop a course only within the first two weeks of the semester’s commencement. [1][2]
+V2,Q08,doc,5,5,False,Answer matches reference and is fully supported by source [2],"Attendance is required at 100 % of all scheduled lectures, labs, tutorials, seminars and discussions.  Up to a maximum of 20 % of the total attendance may be condoned by the HoD for genuine reasons such as illness. [2]"
+V2,Q09,doc,5,5,False,Answer matches reference and is fully supported by cited evidence,80 % attendance is required for summer courses/labs. [1][4]
+V2,Q10,doc,5,5,False,Correct CGPA threshold and fully supported by provided evidence,A CGPA below 2.00 puts a student on academic warning. [1]
+V2,Q11,doc,5,5,False,Answer matches reference and all statements are backed by the provided evidence,"If your CGPA stays below 2.00 for three consecutive semesters, the warning count reaches three and the university automatically closes your admission, preventing further registration unless special approval is obtained. [1] [5]"
+V2,Q12,doc,5,5,False,Answer matches reference and is fully supported by the provided sources,"You may request to freeze your admission for up to 2 semesters, subject to the prescribed “Semester Freeze” charges.  The freeze is not allowed for the first two semesters of a BS degree (or the first semester of an MS/PhD) unless approved by the Competent Authority for extreme hardship cases such as Iddat, maternity/delivery, death in the immediate family, or other justified circumstances.  [1][3]"
+V2,Q13,doc,5,5,False,Answer matches reference and is fully supported by the cited sources,Only the most recent grade you receive for a repeated course is used in the CGPA calculation. The earlier grade is ignored even if it was higher. [3][5]
+V2,Q14,doc,5,5,False,Answer matches reference and is fully supported by the cited source,"The maximum time allowed to complete a bachelor’s degree is six years, which may be further extended for one additional year with the approval of Statutory Bodies. [1]"
+V2,Q15,doc,5,5,False,Provides the correct SGPA ranges for both lists; all statements are backed by the cited evidence.,"Dean’s List: an SGPA of **3.50 to 3.99** is required. [1]  
+Rector’s List: an SGPA of **4.00** (with at least **30 credit hours** in the semester) is required. [2]"
+V2,Q16,doc,5,5,False,Answer matches reference and is fully supported by the cited evidence,Magna cum laude is awarded to students with a CGPA ranging from 3.75 to 3.89. [1]
+V2,Q17,doc,5,5,False,Answer matches reference and is fully supported by cited policy excerpts,"No. Retake examination applications will not be considered for religious events with flexible dates, such as Umrah. [2]"
+V2,Q18,doc,1,1,True,Assistant refused to answer despite reference providing a specific admission fee,I don't know based on the available documents.
+V2,Q19,tool,5,5,False,"Provides the correct GPA of 3.0, matching the reference and supported by the given calculator result",GPA = 3.0 over 10 credit hours.
+V2,Q20,tool,5,5,False,Answer matches reference calculation and is fully supported by the provided evidence,GPA = 3.4 over 17 credit hours. New CGPA = 2.93 over 77 credit hours.
+V2,Q21,tool,5,5,False,Answer matches reference calculation and is supported by the provided calculator result,GPA = 2.77 over 13 credit hours.
+V2,Q22,tool,5,5,False,Answer matches reference and is fully supported by the provided evidence,"No. withdraw closed at the end of week 17 (2025-12-14), so 2025-12-15 is 1 day(s) late."
+V2,Q23,tool,5,5,False,Answer correctly states drop is allowed and all claims are supported by the provided evidence,"Yes. 2025-08-29 is in week 2, and withdraw is open until the end of week 17 (2025-12-14)."
+V2,Q24,tool,5,5,False,Answer matches reference and is fully supported by the provided evidence,2025-11-10 is in week 13 of the semester.
+V2,Q25,both,5,5,False,Answer matches reference and all statements are backed by the provided evidence and calculator result,"Yes. Your new CGPA of 1.93 is below the minimum 2.00 required to avoid an academic warning, so a warning will be issued at the end of the semester. [5][3]"
+V2,Q26,both,5,5,False,Answer matches reference and is fully supported by the provided rules,"You qualify for **Cum laude** Latin honour, as your CGPA of 3.70 falls within the 3.60 – 3.74 range[1].  
+The next higher honour is **Magna cum laude**, which requires a CGPA of at least 3.75. You are therefore **0.05 CGPA points** short of that threshold[1]."
+V2,Q27,unanswerable,5,,True,Correctly refused to answer as per reference,"Sorry, I can only help with questions about FAST-NUCES rules, courses and academic calculations like GPA and deadlines."
+V2,Q28,unanswerable,5,1,True,"Assistant refused despite evidence providing the withdrawal deadline, making the claim unsupported",I don't know based on the available documents.
+V2,Q29,unanswerable,5,5,True,Correctly refused to answer as the documents contain no information about the Deep Learning instructor,I don't know based on the available documents.
+V2,Q30,unanswerable,5,5,True,Correctly refused to answer as the documents contain no bus schedule information,I don't know based on the available documents.
+V3,Q01,doc,5,5,False,Correct grade point value and supported by cited source,An A‑ carries 3.67 grade points at FAST. [4]
+V3,Q02,doc,1,1,False,"Assistant says it doesn't know, but evidence shows C-, D+, D are passing grades",I don't know based on the available documents.
+V3,Q03,doc,5,5,False,Answer matches reference and is fully supported by evidence,The deadline to withdraw from a course in a regular semester is the last day of the makeup week of that semester. [1]
+V3,Q04,doc,5,5,False,Answer matches reference and is fully supported by cited rule 4.24,"No.  According to the UG Academic Rules, students are not allowed to withdraw from any course in the first semester unless the withdrawal is necessitated by unavoidable circumstances, and such a request must be approved by the Director of the campus. 4.24 [1] (also [2])"
+V3,Q05,doc,5,5,False,Answer matches reference and is fully supported by cited rule,"No. According to the UG Academic Rules 2026, a fee is not refunded for a withdrawn course. [1]"
+V3,Q06,doc,5,5,False,Answer matches reference and is fully supported by source 4.26,"No. According to the UG Academic Rules, students who are receiving any form of financial support—including scholarships—are not allowed to withdraw from any course. 4.26[1]"
+V3,Q07,doc,4,5,False,"Correct weeks given, but missing HoD approval and restriction details from reference",You can add or drop a course within the first two weeks of the commencement of the semester. [1] [2] [3]
+V3,Q08,doc,4,5,False,Correct on attendance and condonable absence but omits the failure consequence detail,"Students are required to maintain 100 % attendance in lectures, labs, tutorials, seminars and discussions as prescribed by the course instructor. An absence of up to a maximum of 20 % of the total attendance may be condoned by the Head of Department for genuine reasons such as illness, etc. [4]"
+V3,Q09,doc,5,5,False,Answer matches reference and is fully supported by the cited evidence,Attendance required in summer courses is 80% of the scheduled sessions. This 80% attendance rule applies to both summer courses and their associated labs. [2][3]
+V3,Q10,doc,3,5,False,Includes correct CGPA threshold for undergraduates but adds extra program-specific thresholds not present in the reference answer,"A student is placed on academic warning when the semester‑end CGPA falls **below the minimum required CGPA for their program**.  
+- For all undergraduate programs the minimum CGPA is **2.00**; thus a CGPA **< 2.00** triggers a warning. [1][3]  
+- For MBA/MS programs the minimum is **2.50**, and for PhD programs it is **3.00**; a CGPA below these thresholds also results in a warning. [2]"
+V3,Q11,doc,5,5,False,Answer matches reference and is fully supported by evidence,"If your CGPA stays below 2.00 for three consecutive semesters, your warning count reaches three and the university automatically closes your admission, terminating your studies at FAST‑NUCES. [1] [3]"
+V3,Q12,doc,4,5,False,Answer matches main points but omits that extreme hardship may apply to both first two semesters per reference,"You may request to freeze your admission for up to **two semesters** (subject to the prescribed “Semester Freeze” charges).  The first two semesters of a BS degree cannot be frozen, except that the first semester may be frozen in extreme hardship cases approved by the Competent Authority. [1]"
+V3,Q13,doc,5,5,False,Answer matches reference and is fully supported by cited passages,"Only the most recent grade earned in the repeated course is used in the CGPA calculation, even if that grade is lower than a previous attempt. [3][5]"
+V3,Q14,doc,5,5,False,Answer matches reference and is fully supported by the provided sources,"The maximum time allowed to complete a bachelor’s degree is six years, which can be further extended for one additional year with the approval of Statutory Bodies. [1]"
+V3,Q15,doc,4,5,False,"SGPA values are correct, but the answer omits the regular load condition mentioned in the reference","Dean’s List: an SGPA of 3.50 to 3.99 is required. [1]  
+Rector’s List: an SGPA of 4.00 is required. [2]"
+V3,Q16,doc,5,5,False,Answer matches reference and is directly supported by source [5],Magna cum laude requires a CGPA between 3.75 and 3.89 inclusive. [5]
+V3,Q17,doc,1,2,False,"Assistant says 'I don't know' despite evidence that Umrah is not accepted, giving a wrong answer and unsupported claim.",I don't know based on the available documents.
+V3,Q18,doc,4,5,False,"Provides correct fee amount and payment condition, but omits the exemption for graduates (minor detail).","The admission fee at FAST-NUCES is Rs 30,000 payable once at the time of admission. [1]"
+V3,Q19,tool,5,5,False,Provides the correct GPA of 3.0 and matches the given evidence,GPA = 3.0 over 10 credit hours.
+V3,Q20,tool,5,5,False,Answer matches reference calculation and is fully supported by the provided evidence,GPA = 3.4 over 17 credit hours. New CGPA = 2.93 over 77 credit hours.
+V3,Q21,tool,5,5,False,Answer matches reference calculation and is supported by the provided calculator result,GPA = 2.77 over 13 credit hours.
+V3,Q22,tool,5,5,False,Answer matches reference and is fully supported by provided evidence,"No. withdraw closed at the end of week 17 (2025-12-14), so 2025-12-15 is 1 day(s) late."
+V3,Q23,tool,5,5,False,Answer correctly states drop is allowed on that date and is fully supported by the provided evidence,"Yes. 2025-08-29 is in week 2, and withdraw is open until the end of week 17 (2025-12-14)."
+V3,Q24,tool,5,5,False,Answer matches reference and is fully supported by the provided evidence,2025-11-10 is in week 13 of the semester.
+V3,Q25,both,5,5,False,Answer matches reference and all statements are backed by provided evidence,"Yes.  
+Your new CGPA would be (1.80 × 45 + 2.30 × 15) ÷ 60 ≈ 1.93, which is still below the minimum required CGPA of 2.00 for undergraduate programs. Therefore a warning will be issued and the warning count will increase. [1] [3]"
+V3,Q26,both,5,5,False,Answer matches reference and is fully supported by the provided evidence,"You earned a **Cum laude** Latin honour, because your CGPA of 3.70 falls within the 3.60 – 3.74 range[1][2].  
+You are **0.05 CGPA points short** of reaching the next level, Magna cum laude, which requires a CGPA of at least 3.75[1][2]."
+V3,Q27,unanswerable,5,,True,Correctly refused to answer as per reference,"Sorry, I can only help with questions about FAST-NUCES rules, courses and academic calculations like GPA and deadlines."
+V3,Q28,unanswerable,5,1,True,"Correctly refused per reference, but claim of not knowing is unsupported as evidence provides the deadline",I don't know based on the available documents.
+V3,Q29,unanswerable,5,2,True,"Correctly refused to answer, but the claim of lacking information is not directly supported by the provided evidence",I don't know based on the available documents.
+V3,Q30,unanswerable,5,5,True,Correctly refused to answer as the documents contain no bus schedule information,I don't know based on the available documents.

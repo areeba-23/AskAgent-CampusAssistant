@@ -1,0 +1,4 @@
+﻿version,correctness (mean 1-5),answers scored 4-5,faithfulness (mean 1-5),recall@3,recall@5,tool results correct,correct refusals,false refusals
+V1 LLM alone,2.9,14/30,n/a,n/a,n/a,6/8,2/4,0
+V2 AskAgent,4.7,28/30,4.59,17/20,19/20,7/8,4/4,1
+V3 AskAgent + HyDE,4.5,27/30,4.52,19/20,20/20,7/8,4/4,2
