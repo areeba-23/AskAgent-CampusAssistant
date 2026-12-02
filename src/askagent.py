@@ -86,6 +86,7 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     if "--hyde" in args:
         config.USE_HYDE = True
+        RESULTS_FILE = "part_c_hyde_results.csv"   # keep the baseline file intact
         args.remove("--hyde")
 
     if args and args[0] == "--test":
